@@ -1,0 +1,29 @@
+{
+    "rust-analyzer.server.extraEnv": {
+        "RAYON_NUM_THREADS": "16",
+        "CARGO_TARGET_DIR": "debug",
+        "RUSTFLAGS": "-C target-cpu=native -C llvm-args=-fp-contract=fast",
+        "LD_LIBRARY_PATH": "/home/a/Software/tblis-1.3.0/lib:/home/a/Software/OpenBLAS-0.3.28/lib:/home/a/Software/blis-2.0/lib:$LD_LIBRARY_PATH",
+    },
+    "rust-analyzer.cargo.extraEnv": {
+        "RAYON_NUM_THREADS": "16",
+        "CARGO_TARGET_DIR": "debug",
+        "RUSTFLAGS": "-C target-cpu=native -C llvm-args=-fp-contract=fast",
+        "LD_LIBRARY_PATH": "/home/a/Software/tblis-1.3.0/lib:/home/a/Software/OpenBLAS-0.3.28/lib:/home/a/Software/blis-2.0/lib:$LD_LIBRARY_PATH",
+    },
+    "rust-analyzer.runnables.extraEnv": {
+        "RAYON_NUM_THREADS": "16",
+        "CARGO_TARGET_DIR": "debug",
+        "RUSTFLAGS": "-C target-cpu=native -C llvm-args=-fp-contract=fast",
+        "LD_LIBRARY_PATH": "/home/a/Software/tblis-1.3.0/lib:/home/a/Software/OpenBLAS-0.3.28/lib:/home/a/Software/blis-2.0/lib:$LD_LIBRARY_PATH",
+    },
+    "rust-analyzer.cargo.noDefaultFeatures": true,
+    "[rust]": {
+        "editor.defaultFormatter": "rust-lang.rust-analyzer", 
+        "editor.formatOnSave": true
+    },
+    "rust-analyzer.check.command": "clippy",
+    "python-envs.defaultEnvManager": "ms-python.python:conda",
+    "python-envs.defaultPackageManager": "ms-python.python:conda",
+    "python-envs.pythonProjects": [],
+}

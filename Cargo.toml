@@ -1,0 +1,12 @@
+[package]
+name = "rstsr-dev-notes"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+num = "*"
+rayon = "*"
+rstsr = { path = "../rstsr/rstsr", features = ["faer"] }
+
+[profile.dev]
+opt-level = 3
