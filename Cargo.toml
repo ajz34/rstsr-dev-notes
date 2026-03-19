@@ -6,7 +6,9 @@ edition = "2024"
 [dependencies]
 num = "*"
 rayon = "*"
-rstsr = { path = "../rstsr/rstsr", features = ["faer"] }
+rstsr = { path = "../rstsr/rstsr", features = ["faer", "tblis"] }
+rstsr-core = { path = "../rstsr/rstsr-core", default-features = false }
+tblis-src = { version = "0.2" }
 
 [profile.dev]
 opt-level = 3
