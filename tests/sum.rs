@@ -126,7 +126,8 @@ fn efficiency_vecdot() {
         }
     }
 
-    // rstsr  100 msec
+    // rstsr  100 msec  (before optimize)
+    // rstsr   48 msec  (after optimize)
     // numpy 1330 msec
     println!("=== vecdot (axes 0) ===");
     for i in 0..10 {
